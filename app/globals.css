@@ -1,0 +1,170 @@
+:root {
+  color-scheme: only light;
+  font-family: "Noto Sans Arabic", "Segoe UI", sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  max-width: 960px;
+  width: 100%;
+  padding: 3rem 1.5rem;
+}
+
+section {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #0ea5e9;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin: 1.5rem 0 0.75rem;
+  color: #1d4ed8;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 1.05rem;
+  margin: 0.75rem 0;
+}
+
+ul {
+  padding-right: 1.25rem;
+}
+
+li {
+  margin: 0.5rem 0;
+  line-height: 1.8;
+}
+
+figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.figure-image-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(30, 64, 175, 0.15);
+}
+
+.figure-image {
+  object-fit: cover;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.button-bar {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+.button-primary,
+.button-secondary {
+  border: none;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button-primary {
+  background: linear-gradient(135deg, #0ea5e9 0%, #1d4ed8 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(14, 165, 233, 0.35);
+}
+
+.button-secondary {
+  background: linear-gradient(135deg, #4ade80 0%, #16a34a 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.35);
+}
+
+.button-primary:hover,
+.button-secondary:hover {
+  transform: translateY(-3px);
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.meta-card {
+  background-color: #eff6ff;
+  border-radius: 12px;
+  padding: 1rem;
+  color: #1e3a8a;
+  box-shadow: inset 0 0 0 1px rgba(30, 64, 175, 0.1);
+}
+
+.meta-card span {
+  display: block;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.meta-card strong {
+  font-size: 1.1rem;
+}
+
+footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 2rem 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
